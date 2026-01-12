@@ -1,0 +1,59 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@200;300;400;600&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Oleo+Script+Swash+Caps:wght@400;700&family=Permanent+Marker&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&family=UnifrakturMaguntia&display=swap');
+
+/* ------------------------------- 1. Global Styles -------------------------------- */
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Poppins", sans-serif;
+    font-size: 14px;
+}
+
+/*h1 {*/
+/*    font-family: "Permanent Marker", cursive;*/
+/*    font-size: 60px;*/
+/*}*/
+
+/* ------------------------------- 2. Areas ---------------------------------------- */
+
+/* --------------- 2.1 Header ------------------------- */
+
+header {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background: url('./assets/world_map.png') no-repeat top center fixed;
+    background-size: cover;
+}
+
+/* --------------- 2.2 Main ------------------------- */
+
+.container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+
+/* ------------------------------- 3. Reusable ---------------------------------------- */
+
+/* --------------- 3.1 Button ------------------------- */
+
+button {
+    padding: 8px 16px;
+    border: 0.5px solid grey;
+    border-radius: 3px;
+}
+
+.error-message {
+    color: red;
+}
